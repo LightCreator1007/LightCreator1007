@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png" height="48" align="top" alt="Zubat" /> &nbsp; **Zubat** · Zubat live in caves, down where the sun’s light won’t reach. In the morning, they gather together to keep each other warm as they sleep.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/317.png" height="48" align="top" alt="Swalot" /> &nbsp; **Swalot** · It swallows anything whole. It sweats toxic fluids from its follicles to douse foes.
 <!-- POKEMON-FACT:END -->
 
 ## links
