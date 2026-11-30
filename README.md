@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/317.png" height="48" align="top" alt="Swalot" /> &nbsp; **Swalot** · It swallows anything whole. It sweats toxic fluids from its follicles to douse foes.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/643.png" height="48" align="top" alt="Reshiram" /> &nbsp; **Reshiram** · When Reshiram’s tail flares, the heat energy moves the atmosphere and changes the world’s weather.
 <!-- POKEMON-FACT:END -->
 
 ## links
