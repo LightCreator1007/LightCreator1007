@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/643.png" height="48" align="top" alt="Reshiram" /> &nbsp; **Reshiram** · When Reshiram’s tail flares, the heat energy moves the atmosphere and changes the world’s weather.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png" height="48" align="top" alt="Dewgong" /> &nbsp; **Dewgong** · Its entire body is a snowy white. Unharmed by even intense cold, it swims powerfully in icy waters.
 <!-- POKEMON-FACT:END -->
 
 ## links
