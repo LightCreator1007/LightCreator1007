@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png" height="48" align="top" alt="Dewgong" /> &nbsp; **Dewgong** · Its entire body is a snowy white. Unharmed by even intense cold, it swims powerfully in icy waters.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/269.png" height="48" align="top" alt="Dustox" /> &nbsp; **Dustox** · It is a nocturnal POKéMON that flies from fields and mountains to the attraction of streetlights at night. It looses highly toxic powder from its wings.
 <!-- POKEMON-FACT:END -->
 
 ## links
