@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/269.png" height="48" align="top" alt="Dustox" /> &nbsp; **Dustox** · It is a nocturnal POKéMON that flies from fields and mountains to the attraction of streetlights at night. It looses highly toxic powder from its wings.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/436.png" height="48" align="top" alt="Bronzor" /> &nbsp; **Bronzor** · They are found in ancient tombs. The patterns on their backs are said to be imbued with mysterious power.
 <!-- POKEMON-FACT:END -->
 
 ## links
