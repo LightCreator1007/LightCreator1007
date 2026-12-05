@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/436.png" height="48" align="top" alt="Bronzor" /> &nbsp; **Bronzor** · They are found in ancient tombs. The patterns on their backs are said to be imbued with mysterious power.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/67.png" height="48" align="top" alt="Machoke" /> &nbsp; **Machoke** · The muscles cover­ ing its body teem with power. Even when still, it exudes an amazing sense of strength.
 <!-- POKEMON-FACT:END -->
 
 ## links
