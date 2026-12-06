@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/67.png" height="48" align="top" alt="Machoke" /> &nbsp; **Machoke** · The muscles cover­ ing its body teem with power. Even when still, it exudes an amazing sense of strength.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/450.png" height="48" align="top" alt="Hippowdon" /> &nbsp; **Hippowdon** · It blasts internally stored sand from ports on its body to create a towering twister for attack.
 <!-- POKEMON-FACT:END -->
 
 ## links
