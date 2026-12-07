@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/450.png" height="48" align="top" alt="Hippowdon" /> &nbsp; **Hippowdon** · It blasts internally stored sand from ports on its body to create a towering twister for attack.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/937.png" height="48" align="top" alt="Ceruledge" /> &nbsp; **Ceruledge** · The fiery blades on its arms burn fiercely with the lingering resentment of a sword wielder who fell before accomplishing their goal.
 <!-- POKEMON-FACT:END -->
 
 ## links
