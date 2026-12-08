@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/937.png" height="48" align="top" alt="Ceruledge" /> &nbsp; **Ceruledge** · The fiery blades on its arms burn fiercely with the lingering resentment of a sword wielder who fell before accomplishing their goal.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/522.png" height="48" align="top" alt="Blitzle" /> &nbsp; **Blitzle** · This Pokémon prefers places with lots of lightning strikes. It catches lightning with its mane and stores the electricity within its body.
 <!-- POKEMON-FACT:END -->
 
 ## links
