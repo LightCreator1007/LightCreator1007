@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/522.png" height="48" align="top" alt="Blitzle" /> &nbsp; **Blitzle** · This Pokémon prefers places with lots of lightning strikes. It catches lightning with its mane and stores the electricity within its body.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/625.png" height="48" align="top" alt="Bisharp" /> &nbsp; **Bisharp** · This pitiless Pokémon commands a group of Pawniard to hound prey into immobility. It then moves in to finish the prey off.
 <!-- POKEMON-FACT:END -->
 
 ## links
