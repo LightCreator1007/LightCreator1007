@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/625.png" height="48" align="top" alt="Bisharp" /> &nbsp; **Bisharp** · This pitiless Pokémon commands a group of Pawniard to hound prey into immobility. It then moves in to finish the prey off.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/892.png" height="48" align="top" alt="Urshifu" /> &nbsp; **Urshifu** · This form of Urshifu is a strong believer in the one-hit KO. Its strategy is to leap in close to foes and land a devastating blow with a hardened fist.
 <!-- POKEMON-FACT:END -->
 
 ## links
