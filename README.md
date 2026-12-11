@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/892.png" height="48" align="top" alt="Urshifu" /> &nbsp; **Urshifu** · This form of Urshifu is a strong believer in the one-hit KO. Its strategy is to leap in close to foes and land a devastating blow with a hardened fist.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png" height="48" align="top" alt="Dodrio" /> &nbsp; **Dodrio** · The strongest head with the thickest neck becomes the leader and gains primary control of the body.
 <!-- POKEMON-FACT:END -->
 
 ## links
