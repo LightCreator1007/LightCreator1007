@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png" height="48" align="top" alt="Dodrio" /> &nbsp; **Dodrio** · The strongest head with the thickest neck becomes the leader and gains primary control of the body.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/898.png" height="48" align="top" alt="Calyrex" /> &nbsp; **Calyrex** · Calyrex is a merciful Pokémon, capable of providing healing and blessings. It reigned over the Galar region in times of yore.
 <!-- POKEMON-FACT:END -->
 
 ## links
