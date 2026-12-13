@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/898.png" height="48" align="top" alt="Calyrex" /> &nbsp; **Calyrex** · Calyrex is a merciful Pokémon, capable of providing healing and blessings. It reigned over the Galar region in times of yore.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/159.png" height="48" align="top" alt="Croconaw" /> &nbsp; **Croconaw** · If it loses a fang, a new one grows back in its place. There are always 48 fangs lining its mouth.
 <!-- POKEMON-FACT:END -->
 
 ## links
