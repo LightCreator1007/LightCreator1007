@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/159.png" height="48" align="top" alt="Croconaw" /> &nbsp; **Croconaw** · If it loses a fang, a new one grows back in its place. There are always 48 fangs lining its mouth.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/501.png" height="48" align="top" alt="Oshawott" /> &nbsp; **Oshawott** · The scalchop on its stomach isn’t just used for battle--it can be used to break open hard berries as well.
 <!-- POKEMON-FACT:END -->
 
 ## links
