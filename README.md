@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/501.png" height="48" align="top" alt="Oshawott" /> &nbsp; **Oshawott** · The scalchop on its stomach isn’t just used for battle--it can be used to break open hard berries as well.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/760.png" height="48" align="top" alt="Bewear" /> &nbsp; **Bewear** · This Pokémon has the habit of hugging its companions. Many Trainers have left this world after their spines were squashed by its hug.
 <!-- POKEMON-FACT:END -->
 
 ## links
