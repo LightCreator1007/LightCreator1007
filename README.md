@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/760.png" height="48" align="top" alt="Bewear" /> &nbsp; **Bewear** · This Pokémon has the habit of hugging its companions. Many Trainers have left this world after their spines were squashed by its hug.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/595.png" height="48" align="top" alt="Joltik" /> &nbsp; **Joltik** · Since it can’t generate its own electricity, it sticks onto large-bodied Pokémon and absorbs static electricity.
 <!-- POKEMON-FACT:END -->
 
 ## links
