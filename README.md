@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/595.png" height="48" align="top" alt="Joltik" /> &nbsp; **Joltik** · Since it can’t generate its own electricity, it sticks onto large-bodied Pokémon and absorbs static electricity.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png" height="48" align="top" alt="Ditto" /> &nbsp; **Ditto** · It can reconstitute its entire cellular structure to change into what it sees, but it returns to normal when it relaxes.
 <!-- POKEMON-FACT:END -->
 
 ## links
