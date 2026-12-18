@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/132.png" height="48" align="top" alt="Ditto" /> &nbsp; **Ditto** · It can reconstitute its entire cellular structure to change into what it sees, but it returns to normal when it relaxes.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png" height="48" align="top" alt="Charmeleon" /> &nbsp; **Charmeleon** · In the rocky mountains where CHARMELEON live, their fiery tails shine at night like stars.
 <!-- POKEMON-FACT:END -->
 
 ## links
