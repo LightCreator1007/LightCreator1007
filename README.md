@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png" height="48" align="top" alt="Charmeleon" /> &nbsp; **Charmeleon** · In the rocky mountains where CHARMELEON live, their fiery tails shine at night like stars.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/501.png" height="48" align="top" alt="Oshawott" /> &nbsp; **Oshawott** · It fights using the scalchop on its stomach. In response to an attack, it retaliates immediately by slashing.
 <!-- POKEMON-FACT:END -->
 
 ## links
