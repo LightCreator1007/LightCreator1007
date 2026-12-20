@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/501.png" height="48" align="top" alt="Oshawott" /> &nbsp; **Oshawott** · It fights using the scalchop on its stomach. In response to an attack, it retaliates immediately by slashing.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/684.png" height="48" align="top" alt="Swirlix" /> &nbsp; **Swirlix** · The sweet smell of cotton candy perfumes Swirlix’s fluffy fur. This Pokémon spits out sticky string to tangle up its enemies.
 <!-- POKEMON-FACT:END -->
 
 ## links
