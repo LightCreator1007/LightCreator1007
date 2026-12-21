@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/684.png" height="48" align="top" alt="Swirlix" /> &nbsp; **Swirlix** · The sweet smell of cotton candy perfumes Swirlix’s fluffy fur. This Pokémon spits out sticky string to tangle up its enemies.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/630.png" height="48" align="top" alt="Mandibuzz" /> &nbsp; **Mandibuzz** · Watching from the sky, they swoop to strike weakened Pokémon on the ground. They decorate themselves with bones.
 <!-- POKEMON-FACT:END -->
 
 ## links
