@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/630.png" height="48" align="top" alt="Mandibuzz" /> &nbsp; **Mandibuzz** · Watching from the sky, they swoop to strike weakened Pokémon on the ground. They decorate themselves with bones.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png" height="48" align="top" alt="Slowbro" /> &nbsp; **Slowbro** · An attached Shellder won’t let go because of the tasty flavor that oozes out of its tail.
 <!-- POKEMON-FACT:END -->
 
 ## links
