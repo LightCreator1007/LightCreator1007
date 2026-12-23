@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png" height="48" align="top" alt="Slowbro" /> &nbsp; **Slowbro** · An attached Shellder won’t let go because of the tasty flavor that oozes out of its tail.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/340.png" height="48" align="top" alt="Whiscash" /> &nbsp; **Whiscash** · Whiscash shakes the ground at high intensities to intimidate its opponents. It swallows its prey whole—along with mud from the swamp floor.
 <!-- POKEMON-FACT:END -->
 
 ## links
