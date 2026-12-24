@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/340.png" height="48" align="top" alt="Whiscash" /> &nbsp; **Whiscash** · Whiscash shakes the ground at high intensities to intimidate its opponents. It swallows its prey whole—along with mud from the swamp floor.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png" height="48" align="top" alt="Onix" /> &nbsp; **Onix** · When it travels underground, it causes rumbling and tremors. It can move at 50 mph.
 <!-- POKEMON-FACT:END -->
 
 ## links
