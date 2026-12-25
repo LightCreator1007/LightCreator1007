@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png" height="48" align="top" alt="Onix" /> &nbsp; **Onix** · When it travels underground, it causes rumbling and tremors. It can move at 50 mph.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/611.png" height="48" align="top" alt="Fraxure" /> &nbsp; **Fraxure** · After battle, this Pokémon carefully sharpens its tusks on river rocks. It needs to take care of its tusks—if one breaks, it will never grow back.
 <!-- POKEMON-FACT:END -->
 
 ## links
