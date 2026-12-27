@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/648.png" height="48" align="top" alt="Meloetta" /> &nbsp; **Meloetta** · The melodies sung by Meloetta have the power to make Pokémon that hear them happy or sad.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/879.png" height="48" align="top" alt="Copperajah" /> &nbsp; **Copperajah** · They came over from another region long ago and worked together with humans. Their green skin is resistant to water.
 <!-- POKEMON-FACT:END -->
 
 ## links
