@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/879.png" height="48" align="top" alt="Copperajah" /> &nbsp; **Copperajah** · They came over from another region long ago and worked together with humans. Their green skin is resistant to water.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/906.png" height="48" align="top" alt="Sprigatito" /> &nbsp; **Sprigatito** · The sweet scent its body gives off mesmerizes those around it. The scent grows stronger when this Pokémon is in the sun.
 <!-- POKEMON-FACT:END -->
 
 ## links
