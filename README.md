@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/906.png" height="48" align="top" alt="Sprigatito" /> &nbsp; **Sprigatito** · The sweet scent its body gives off mesmerizes those around it. The scent grows stronger when this Pokémon is in the sun.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/897.png" height="48" align="top" alt="Spectrier" /> &nbsp; **Spectrier** · It probes its surroundings with all its senses save one—it doesn’t use its sense of sight. Spectrier’s kicks are said to separate soul from body.
 <!-- POKEMON-FACT:END -->
 
 ## links
