@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/897.png" height="48" align="top" alt="Spectrier" /> &nbsp; **Spectrier** · It probes its surroundings with all its senses save one—it doesn’t use its sense of sight. Spectrier’s kicks are said to separate soul from body.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/896.png" height="48" align="top" alt="Glastrier" /> &nbsp; **Glastrier** · Glastrier emits intense cold from its hooves. It’s also a belligerent Pokémon—anything it wants, it takes by force.
 <!-- POKEMON-FACT:END -->
 
 ## links
