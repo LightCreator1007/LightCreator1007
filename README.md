@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/896.png" height="48" align="top" alt="Glastrier" /> &nbsp; **Glastrier** · Glastrier emits intense cold from its hooves. It’s also a belligerent Pokémon—anything it wants, it takes by force.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/912.png" height="48" align="top" alt="Quaxly" /> &nbsp; **Quaxly** · Its strong legs let it easily swim around in even fast-flowing rivers. It likes to keep things tidy and is prone to overthinking things.
 <!-- POKEMON-FACT:END -->
 
 ## links
