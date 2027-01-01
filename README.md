@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/912.png" height="48" align="top" alt="Quaxly" /> &nbsp; **Quaxly** · Its strong legs let it easily swim around in even fast-flowing rivers. It likes to keep things tidy and is prone to overthinking things.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/249.png" height="48" align="top" alt="Lugia" /> &nbsp; **Lugia** · It is said to be the guardian of the seas. It is rumored to have been seen on the night of a storm.
 <!-- POKEMON-FACT:END -->
 
 ## links
