@@ -24,7 +24,7 @@
 ## pokémon of the day
 
 <!-- POKEMON-FACT:START -->
-> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/249.png" height="48" align="top" alt="Lugia" /> &nbsp; **Lugia** · It is said to be the guardian of the seas. It is rumored to have been seen on the night of a storm.
+> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/860.png" height="48" align="top" alt="Morgrem" /> &nbsp; **Morgrem** · This Pokémon absorbs negative emotions and turns them into energy. It’s popular with people who tend to think gloomy thoughts.
 <!-- POKEMON-FACT:END -->
 
 ## links
